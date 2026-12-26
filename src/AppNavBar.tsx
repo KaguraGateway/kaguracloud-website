@@ -1,4 +1,4 @@
-import { AppBar, Box, Container, createStyles, Toolbar, Typography } from "@mui/material";
+import { AppBar, Box, Container, Toolbar, Typography } from "@mui/material";
 import Image from 'next/image';
 import logoPng from '../public/assets/images/logo.png';
 

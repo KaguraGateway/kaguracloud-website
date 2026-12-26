@@ -11,7 +11,7 @@ export default function BasicImageCard(props: BasicImageCardProps) {
     return (
         <Paper>
             <Box>
-                <Image src={props.imageSrc} alt={props.title} layout="responsive"></Image>
+                <Image src={props.imageSrc} alt={props.title} style={{width: "100%", height: "auto"}}></Image>
             </Box>
             <Box>
                 <Typography component="h3" variant="h5" sx={{margin: "16px"}}>{props.title}</Typography>

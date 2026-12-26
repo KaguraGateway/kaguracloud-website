@@ -4,7 +4,7 @@ import MuiLink from '@mui/material/Link';
 
 export default function Copyright() {
   return (
-    <Typography variant="body2" color="text.secondary" align="center">
+    <Typography variant="body2" sx={{ color: 'text.secondary', textAlign: 'center' }}>
       {'Copyright ©'}
       {new Date().getFullYear()}
       {' '}
