@@ -103,7 +103,7 @@ const Home: NextPage = () => {
             <AppNavBar />
             <Box sx={{position: "relative"}}>
                 <Box sx={{width: "100%", height: "100%", minHeight: "400px"}}>
-                    <Image src={katamachiPic} alt="片町夜景" layout="fill" objectFit="cover" objectPosition="bottom"></Image>
+                    <Image src={katamachiPic} alt="片町夜景" fill style={{objectFit: "cover", objectPosition: "bottom"}}></Image>
                 </Box>
                 <Box sx={{position: "absolute", top: "15%", left: "10%", color: "#ffffff"}}>
                     <Box sx={{position: "relative"}}>
@@ -185,12 +185,12 @@ We do not cool the data center all the time, but always use the power of nature 
                     </Box>
                 </Container>
                 <Box sx={{marginTop: "16px"}}>
-                    <Image src={utatuyamaPic} alt="山" layout="responsive"></Image>
+                    <Image src={utatuyamaPic} alt="山" style={{width: "100%", height: "auto"}}></Image>
                 </Box>
             </Box>
             <Box sx={{padding: "48px 0", backgroundColor: "#f2f4f4"}}>
-                <Grid container justifyContent="center" spacing={4}>
-                    <Grid item xs={6}>
+                <Grid container spacing={4} sx={{justifyContent: "center"}}>
+                    <Grid size={6}>
                         <Box sx={{display: "flex", flexDirection: "column", justifyContent: "center", width: "100%", height: "100%"}}>
                             <Typography component="h1" variant="h3" sx={{textAlign: "center"}}>Innovative</Typography>
                             <Typography component="p" variant="body1" sx={{marginTop: "16px", textAlign: "center", color: "#585858"}}>Kagura Cloud provides a service that allows you to reject NewJob.
@@ -201,9 +201,9 @@ It will probably go to the Cartoon Research Society.
                                 </Typography>
                         </Box>
                     </Grid>
-                    <Grid item xs={4}>
+                    <Grid size={4}>
                         <Box>
-                            <Image src={kanazawaPic} alt="金沢駅" layout="responsive"></Image>
+                            <Image src={kanazawaPic} alt="金沢駅" style={{width: "100%", height: "auto"}}></Image>
                         </Box>
                     </Grid>
                 </Grid>
@@ -227,8 +227,8 @@ It will probably go to the Cartoon Research Society.
                     </Box>
             </Box>
             <Box sx={{padding: "48px 0", backgroundColor: "#f2f4f4"}}>
-                <Grid container justifyContent="center" spacing={4}>
-                    <Grid item xs={6}>
+                <Grid container spacing={4} sx={{justifyContent: "center"}}>
+                    <Grid size={6}>
                         <Box sx={{display: "flex", flexDirection: "column", justifyContent: "center", width: "100%", height: "100%"}}>
                             <Typography component="h1" variant="h3" sx={{textAlign: "center"}}>Take it easy</Typography>
                             <Typography component="p" variant="body1" sx={{marginTop: "16px", textAlign: "center", color: "#585858"}}>You may also want to install a layer 3 switching hub in your home.
@@ -237,9 +237,9 @@ Even the difficult NewJob.
                                 </Typography>
                         </Box>
                     </Grid>
-                    <Grid item xs={4}>
+                    <Grid size={4}>
                         <Box>
-                            <Image src={lackPic} alt="金沢駅" layout="responsive"></Image>
+                            <Image src={lackPic} alt="金沢駅" style={{width: "100%", height: "auto"}}></Image>
                         </Box>
                     </Grid>
                 </Grid>
